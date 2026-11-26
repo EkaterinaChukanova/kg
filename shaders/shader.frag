@@ -33,7 +33,6 @@ void main() {
 
     vec3 light = ubo.lightColor.rgb * ubo.lightColor.w;
 
-    // albedo из текстуры
     vec3 base = texture(texSampler, fragTexCoord).rgb;
 
     vec3 color = ubo.ambient.rgb * base
